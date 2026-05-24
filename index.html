@@ -1,0 +1,38 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div id="main-container">
+        <!-- Top Section -->
+        <div id="top-section">
+            <h1>Notes App</h1>
+            <!-- Username, Password, and Login Button -->
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+                <button id="login-btn">Login</button>
+            </form>
+        </div>
+        <!-- Main Block (Task Container) -->
+        <div id="main-block">
+            <h2>Tasks</h2>
+            <!-- Task List -->
+            <ul id="task-list"></ul>
+            <!-- Add Category Button -->
+            <input type="text" id="user-category-input" placeholder="name of category">
+            <button id="add-category-btn">Add Category</button>
+        </div>
+    </div>
+
+    <!-- Script Tag for JavaScript Code -->
+    <script src="script.js"></script>
+</body>
+</html>
